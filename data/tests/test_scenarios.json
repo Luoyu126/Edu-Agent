@@ -1,0 +1,14 @@
+{
+  "quick_learner": {
+    "description": "用户回答快且正确率高",
+    "mock_correct_rate": 0.85
+  },
+  "struggling_learner": {
+    "description": "用户频繁答错，需要补救模式",
+    "mock_correct_rate": 0.35
+  },
+  "off_topic_user": {
+    "description": "用户经常离题，评估置信度低",
+    "mock_correct_rate": 0.2
+  }
+}
